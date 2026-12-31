@@ -1,0 +1,30 @@
+#paragraph{
+font-weight: bold;
+
+}
+
+#customer{
+background-color: rgb(59, 209, 71);
+margin: 80px;
+padding: 30px;
+border-radius: 10px;
+#div p{} 
+
+}
+
+#main{
+display: flex;
+}
+
+.one{
+background-color: rgb(67, 66, 68);
+margin-left: 20px;
+text-align: center;
+padding: 20px;
+border-radius: 20px;
+color: aliceblue;
+}
+
+
+
+
