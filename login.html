@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login-spendora</title>
+
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<script src="bootstrap/js/bootstrap.min.js"></script>
+
+
+</head>
+<body>
+ 
+<legend class="bg-dark text-light "><marquee behavior="" direction="">Student Form</marquee></legend>
+
+<form action="" class="ms-3 bg-info-subtle">
+   <label for="name">First Name</label><br>
+   <input type="text" id="name" required class="w-75 form-control rounded-pill"> <br><br>
+
+   <label for="last">Last Name</label><br>
+   <input type="text" id="last" required class="w-75 form-control rounded-pill"> <br><br>
+
+    <label for="father">Father's Name</label><br>
+    <input type="text" id="father" required class="form-control rounded-pill w-75"> <br><br>
+
+    <label for="">Gender:</label>
+
+    <input type="radio" id="male" name="gender" value="Male">
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="gender" value="Female">
+    <label for="female">Female</label>
+
+    <input type="radio" id="other" name="gender" value="Others">
+    <label for="other">Others</label> <br><br>
+
+    <label for="birth">Date Of Birth</label><br>
+    <input type="date" id="birth" class="form-control rounded-pill w-75"> <br><br>
+
+    <label for="number">Roll Number</label><br>
+    <input type="text" id="number" class="w-75 form-control rounded-pill"> <br><br>
+
+    <label for="file">Documents</label>
+    <input type="file" id="file" required> <br><br>
+
+    <label for="blood group">Blood Group</label>
+    <select name="bloodgroup" id="bloodgroup" required class="form-select rounded-pill w-75">
+      <option value="" disabled selected>select blood group</option>
+      <option value="A">A</option>
+      <option value="B">B</option>
+      <option value="O">O</option>
+    </select>
+    <br><br>
+
+    <label for="history">Perfomance History</label> <br>
+    <textarea name="history" id="history" rows="5" cols="50" placeholder="enter stdents perfomance history..." required class="form-control rounded-5 w-75">
+    </textarea><br><br>
+
+    <button class="btn btn-outline-danger">Submit</button>
+    <button class="btn btn-outline-success">reset</button>
+
+</form>
+<br><br><br>
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>
